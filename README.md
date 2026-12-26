@@ -82,9 +82,17 @@
 
 ### 4. Host & Primary Admin Command Center (`/admin`)
 - Protected by your Primary Admin Passcode (defaults to `RESPORT2026`, customizable in `/admin` or via `NEXT_PUBLIC_ADMIN_PASSWORD` in Vercel).
-- **12 Integrated Admin Modules:** Bookings Inbox, Registered Athletes, Live Queue & TV, Clinical Appointments, Session Packages, Payments & Revenue Charts (with styled **Excel `.xls` Export**), Branches & Customer Service, Admin Approvals & Multi-Theme Branding, Site & Contact CMS, Packages & Pricing, Divisions & Services, and Host & Security.
+- **13 Integrated Admin Modules:** Bookings Inbox (with ID Card Viewer), Registered Athletes (with ID Card Viewer), **AI Plans & Doctor Check**, Live Queue & TV, Clinical Appointments, Session Packages, Payments & Revenue Charts (with styled **Excel `.xls` Export**), Branches & Customer Service, Admin Approvals & Multi-Theme Branding, Site & Contact CMS, Official Pricing CMS, Divisions & Services, and Host & Security.
 
-### 5. Pitch & Video Playbook
+### 5. Built-In RE AI Coach, Official Pricing & ID Card Verification
+- **Official Civilian / Armed Forces / Police Pricing (`/plans`):** Exact Gym (Single Session, 1M, 3M, 6M, 1Y), REcover Spa, and REhab Assessment/Sessions/Packages rates with built-in Police per-session calculator.
+- **ID Upload & Live Camera Verification:** Armed Forces & Police members upload or snap their official ID card — and family members (**Son, Daughter, Wife**) upload or snap their **Clubs & Hotels ID** — verified by Admin inside `/admin`.
+- **Built-In RE AI Coach & Doctor-Verified Plans (`/portal?tab=ai_plans`):**
+  - Site-wide bilingual **RE AI Helper** chat widget answering pricing, ID rules, doctors, and booking questions.
+  - **Extra AI Subscription Add-On** (`+600 Civilian` / `+450 Armed Forces` / `+350 Police` EGP/mo) unlocked after a base membership to generate personalized **Gym (`REstrength`)**, **Nutrition (`REshape`)**, and **Recovery (`REcover`)** plans.
+  - **Mandatory Clinical Review:** Every AI-generated plan is routed directly to logged-in doctors (**Dr. Zosta Basha** & **Dr. Amr Yuri**) to inspect, add clinical overrides, and approve or request revision.
+
+### 6. Pitch & Video Playbook
 - Includes [`PITCH_AND_VIDEO_SCRIPT.md`](PITCH_AND_VIDEO_SCRIPT.md) and [`demo-assets/`](demo-assets/) (inspired by the Asili Redesign presentation pack) with a 60-second demo video script, Instagram DM template, and cold email pitch.
 
 ---
