@@ -7,6 +7,10 @@
   <strong>Egypt's Complete Athlete Ecosystem, Sport Luxury Gym, Rehab Clinic, Recovery Centre & Tele-Queueing OS — Nasr City, Cairo</strong>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-mostafa-226053453"><strong>💼 Contact on LinkedIn</strong></a>
+</p>
+
 ## Feature Overview Posters (English & Arabic)
 
 ### English Feature Guide
