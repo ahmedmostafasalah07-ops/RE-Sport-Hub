@@ -7,26 +7,6 @@
   <strong>Egypt's Complete Athlete Ecosystem, Sport Luxury Gym, Rehab Clinic, Recovery Centre & Tele-Queueing OS — Nasr City, Cairo</strong>
 </p>
 
-<p align="center">
-  <a href="https://resport-hub-website.vercel.app"><strong>🌐 Live Website</strong></a> &nbsp;•&nbsp;
-  <a href="https://resport-hub-website.vercel.app/docs/resport-hub-demo.webm"><strong>🎬 Watch HD Demo Video</strong></a> &nbsp;•&nbsp;
-  <a href="https://resport-hub-website.vercel.app/portal"><strong>❤️ Health OS Portal</strong></a> &nbsp;•&nbsp;
-  <a href="https://resport-hub-website.vercel.app/login"><strong>🏋️ Athlete Login</strong></a> &nbsp;•&nbsp;
-  <a href="https://resport-hub-website.vercel.app/admin"><strong>🛡️ Admin Console</strong></a>
-</p>
-
-## Live Demo Video & Preview
-
-> **🎬 Watch Full HD Walkthrough (1280×720):** [Play `resport-hub-demo.webm` Online](https://resport-hub-website.vercel.app/docs/resport-hub-demo.webm) · [Download Video File](public/docs/resport-hub-demo.webm)
-
-<p align="center">
-  <a href="https://resport-hub-website.vercel.app/docs/resport-hub-demo.webm">
-    <img src="public/docs/demo-showcase.png" alt="Click to Watch RE Sport Hub HD Demo Video" width="100%" />
-  </a>
-</p>
-
----
-
 ## Feature Overview Posters (English & Arabic)
 
 ### English Feature Guide
@@ -41,7 +21,7 @@
 
 ---
 
-## Live Demo Screenshots
+## Project Screenshots
 
 | Home & 4 RE Divisions (`/`) | Health OS Athlete Portal (`/portal`) |
 | :---: | :---: |
@@ -101,13 +81,6 @@
 - **Next.js 15** (App Router) • **React 19** • **TypeScript**
 - **Tailwind CSS v4** • **Lucide React**
 - **Supabase** (`@supabase/supabase-js`) • **PWA Manifest** (`public/manifest.json`)
-
-## Live Deployment (Vercel)
-
-- **Main Website:** [https://resport-hub-website.vercel.app](https://resport-hub-website.vercel.app)
-- **Health OS Portal (Athlete & Doctor):** [https://resport-hub-website.vercel.app/portal](https://resport-hub-website.vercel.app/portal)
-- **Athlete Login & Sign Up:** [https://resport-hub-website.vercel.app/login](https://resport-hub-website.vercel.app/login)
-- **Primary Admin Command Center:** [https://resport-hub-website.vercel.app/admin](https://resport-hub-website.vercel.app/admin)
 
 ## Cloud Database Setup (Supabase + Vercel)
 1. Create a free project at [supabase.com](https://supabase.com) and run [`supabase/schema.sql`](supabase/schema.sql) in the **SQL Editor**.
